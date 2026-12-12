@@ -118,9 +118,19 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square)
 
+### `06` — AI-Assisted Research & Agentic Automation
+
+Every pipeline above is built and kept running with AI coding agents — prompting, reviewing, and automating end-to-end rather than hand-coding each piece.
+
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT_%2F_Codex-10A37F?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity_(Agents)-4285F4?style=flat-square&logo=google&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0F172A?style=flat-square)
+
 ---
 
-### `06` — GitHub Analytics & Activity
+### `07` — GitHub Analytics & Activity
 
 <div align="center">
   <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nnd1106&theme=tokyonight" alt="GitHub Stats" />
@@ -143,7 +153,7 @@
 
 ---
 
-### `07` — Currently Exploring
+### `08` — Currently Exploring
 
 - Automated equity research pipelines (GitHub Actions + live market data)
 - Risk modelling — VaR/CVaR, stress testing, Monte Carlo
