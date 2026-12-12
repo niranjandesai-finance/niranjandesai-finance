@@ -1,0 +1,39 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Niranjan Desai — Equity Research, Valuation &amp; Risk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- stylised ticker / price-chart line -->
+  <polyline points="40,190 130,170 220,205 310,150 400,165 490,110 580,135 670,90 760,120 850,70 940,95 1030,55 1120,75 1160,40"
+            fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <circle cx="1160" cy="40" r="5" fill="#34D399"/>
+
+  <text x="60" y="110" font-family="'Segoe UI', Arial, sans-serif" font-size="46" font-weight="700" fill="#F8FAFC" letter-spacing="1">
+    Niranjan Desai
+  </text>
+  <text x="60" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500" fill="#94A3B8" letter-spacing="0.5">
+    MBA Finance &#8226; Equity Research &amp; Valuation &#8226; Risk Modelling
+  </text>
+
+  <rect x="60" y="175" width="520" height="3" fill="url(#line)"/>
+
+  <text x="60" y="210" font-family="'Fira Code', Consolas, monospace" font-size="15" fill="#34D399">
+    NSE: +1.84% &#9650;
+  </text>
+  <text x="220" y="210" font-family="'Fira Code', Consolas, monospace" font-size="15" fill="#64748b">
+    DCF &#8226; Comps &#8226; LBO &#8226; VaR &#8226; Monte Carlo
+  </text>
+</svg>
